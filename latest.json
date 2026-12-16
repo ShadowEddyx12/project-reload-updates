@@ -1,0 +1,7 @@
+{
+    "version":  "2.0.3",
+    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.0.3/ProjectReload.exe",
+    "sha256":  "dd8223e346b055b7fb0615fa2dd96c674e5b65a4aed89131c1fc7065b772ef56",
+    "notes":  "Correzione del controllo aggiornamenti: ora funziona anche se GitHub non risponde o limita le richieste.",
+    "mandatory":  false
+}
