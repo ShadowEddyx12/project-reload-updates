@@ -1,7 +1,7 @@
 {
-    "version":  "2.1.0",
-    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.1.0/ProjectReload.exe",
-    "sha256":  "bc9fa8ee42a37a998077fb83c094de8cfc949b87314a24f6c63c85189e300569",
+    "version":  "2.0.4",
+    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.0.4/ProjectReload.exe",
+    "sha256":  "7b833c809ab4bfa97137084cc116ae15d11d785b1d19266deef5cefa564d3db0",
     "notes":  "Nuove immagini reali di Fortnite 7.30 in Home e Libreria e download diretto della build PC 7.30 tramite manifest Epic nella Libreria.",
     "mandatory":  false
 }
