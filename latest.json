@@ -1,7 +1,7 @@
 {
-    "version":  "2.1.0",
-    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.1.0/ProjectReload.exe",
-    "sha256":  "a15e6c5a68a4c80ac4ecaaca7ec7c8803978143d9bdf810d948fad078b0dc544",
-    "notes":  "Project Reload v2.1.0 - Aggiornamento a Fortnite 12.41 (Capitolo 2 Stagione 2). Nuovo logo, nuovi asset grafici nel launcher e download diretto della build PC 12.41.",
+    "version":  "2.1.1",
+    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.1.1/ProjectReload.exe",
+    "sha256":  "19e91a8c9249984482ac7096f1ca31121b70d334a0cc97fe10c858fd0ac58ed3",
+    "notes":  "Project Reload v2.1.1 - Nuova musica lobby C2S2 (Spies!) al 30%, scritte impostazioni aggiornate a C2S2 e download del manifest piu robusto con ripresa automatica in caso di errore di rete.",
     "mandatory":  false
 }
