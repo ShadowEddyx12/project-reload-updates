@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.4",
-    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.0.4/ProjectReload.exe",
-    "sha256":  "7b833c809ab4bfa97137084cc116ae15d11d785b1d19266deef5cefa564d3db0",
-    "notes":  "Nuove immagini reali di Fortnite 7.30 in Home e Libreria e download diretto della build PC 7.30 tramite manifest Epic nella Libreria.",
+    "version":  "2.1.0",
+    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.1.0/ProjectReload.exe",
+    "sha256":  "a15e6c5a68a4c80ac4ecaaca7ec7c8803978143d9bdf810d948fad078b0dc544",
+    "notes":  "Project Reload v2.1.0 - Aggiornamento a Fortnite 12.41 (Capitolo 2 Stagione 2). Nuovo logo, nuovi asset grafici nel launcher e download diretto della build PC 12.41.",
     "mandatory":  false
 }
