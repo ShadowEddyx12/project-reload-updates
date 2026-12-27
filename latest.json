@@ -1,7 +1,7 @@
 {
-    "version":  "2.1.2",
-    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.1.2/ProjectReload.exe",
-    "sha256":  "911f0b90a8000b0a0623dbee41c46bc95b913533b72246a6a94141364c8b0ce2",
-    "notes":  "Project Reload v2.1.2 - Download build con velocita e tempo rimanente stimato, piu tentativi automatici sui chunk e sul manifest.",
+    "version":  "2.1.3",
+    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.1.3/ProjectReload.exe",
+    "sha256":  "ad4a5c1adf05171d8653c474c1ef350a98bf504bc844d1a79941c4b088b842ba",
+    "notes":  "Project Reload v2.1.3 - Download diretto via LAN se disponibile (piu veloce del tunnel pubblico), altrimenti tunnel.",
     "mandatory":  false
 }
