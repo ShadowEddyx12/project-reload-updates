@@ -1,7 +1,7 @@
 {
-    "version":  "2.1.3",
-    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.1.3/ProjectReload.exe",
-    "sha256":  "ad4a5c1adf05171d8653c474c1ef350a98bf504bc844d1a79941c4b088b842ba",
-    "notes":  "Project Reload v2.1.3 - Download diretto via LAN se disponibile (piu veloce del tunnel pubblico), altrimenti tunnel.",
+    "version":  "2.2.0",
+    "url":  "https://github.com/ShadowEddyx12/project-reload-updates/releases/download/v2.2.0/ProjectReload.exe",
+    "sha256":  "1dcee170a1a9ccf048edc2a173aa1841fa6bd2fd87ec6905a7227c9da135c1fc",
+    "notes":  "Download veloce anche fuori dalla LAN: i file della build 12.41 arrivano dal mirror ZIP pubblico (archive.org, ~40 GB compressi invece di 83) con verifica SHA-1; solo i pochi file diversi vengono presi dal server. Include download diretto via LAN (2.1.3).",
     "mandatory":  false
 }
